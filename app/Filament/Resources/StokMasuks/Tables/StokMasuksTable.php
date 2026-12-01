@@ -21,7 +21,12 @@ class StokMasuksTable
                 TextColumn::make('user.name')
                     ->label('Dicatat Oleh')
                     ->searchable(),
-
+                TextColumn::make('detail_stok_masuks.bahan.nama_bahan')
+                    ->label('Bahan Baku')                    
+                    ->searchable(),
+                TextColumn::make('detail_stok_masuks.jumlah')
+                    ->label('Jumlah masuk')
+                    ->searchable(),
                 TextColumn::make('tanggal')
                     ->label('Tanggal Masuk')
                     ->dateTime('d/m/Y H:i')
