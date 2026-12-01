@@ -3,6 +3,9 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
 
 class Stok_masuk extends Model
 {
@@ -16,13 +19,14 @@ class Stok_masuk extends Model
         'catatan',
     ];
 
-        public function user(): BelongsTo
+    public function user(): BelongsTo
     {
         return $this->belongsTo(User::class, 'id_user', 'id');
     }
 
     // Relasi ke tabel detail_stok_masuks
-    public function detail_stok_masuks(){
-        return $this->hasMany(Detail_stok_masuks::class,'id_stok_masuk','id_stok_masuk');
+    public function detail_stok_masuks(): HasMany
+    {
+        return $this->hasMany(detail_stok_masuk::class, 'id_stok_masuk', 'id_stok_masuk');
     }
 }

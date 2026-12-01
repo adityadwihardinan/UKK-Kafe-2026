@@ -76,6 +76,10 @@ class KasirPanelProvider extends PanelProvider
                 Authenticate::class,
             ])
 
+            ->persistentMiddleware([
+                'panel:kasir',
+            ])
+
             ->bootUsing(function (): void {
                 app()->bind(
                     LoginResponse::class,

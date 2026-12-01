@@ -1,0 +1,130 @@
+/* Jika menggunakan Tailwind v4, gunakan baris di bawah ini: */
+@import "tailwindcss";
+
+/* Jika menggunakan Tailwind v3, hapus baris di atas dan aktifkan 3 baris di bawah ini: */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@layer base {
+    body {
+        @apply bg-[#F7F7F5] text-[#1A382B] font-sans antialiased m-0 p-0;
+    }
+}
+
+@layer components {
+    /* --- NAVBAR --- */
+    .navbar {
+        @apply bg-[#193B2D] px-8 py-5 flex items-center justify-between text-white;
+    }
+
+    .navbar .brand h1 {
+        @apply text-2xl font-bold text-[#D9F07E] leading-tight m-0;
+    }
+
+    .navbar .nav-center {
+        @apply flex flex-col items-center gap-2;
+    }
+
+    .navbar .nav-label {
+        @apply text-[11px] tracking-widest text-gray-300 uppercase;
+    }
+
+    .navbar .nav-links {
+        @apply flex items-center gap-6 text-sm;
+    }
+
+    .navbar .nav-links a {
+        @apply text-gray-200 hover:text-white transition px-4 py-1.5 rounded-md;
+    }
+
+    .navbar .nav-links a.active {
+        @apply bg-[#D9F07E] text-[#193B2D] font-semibold;
+    }
+
+    .navbar .nav-right a {
+        @apply text-sm text-gray-200 hover:text-white flex items-center gap-2;
+    }
+
+    /* --- BODY --- */
+    .body {
+        @apply max-w-6xl mx-auto px-6 py-8;
+    }
+
+    .body .header-text h1 {
+        @apply text-2xl font-bold text-[#193B2D] m-0;
+    }
+
+    .body .header-text h3 {
+        @apply text-sm font-normal text-gray-500 mt-1 mb-6;
+    }
+
+    /* --- CONTAINER KARTU UTAMA --- */
+    .bg-card {
+        @apply bg-white rounded-2xl p-6 shadow-sm border border-gray-100;
+    }
+
+    /* Bagian Pencarian & Kategori */
+    .filter-section label {
+        @apply block text-[11px] font-semibold tracking-wider text-gray-500 uppercase mb-2;
+    }
+
+    .filter-section input {
+        @apply w-full max-w-md bg-[#F5F5F2] text-sm text-gray-700 px-4 py-2.5 rounded-lg border-none focus:outline-none focus:ring-2 focus:ring-[#193B2D];
+    }
+
+    .category-tabs {
+        @apply flex gap-2 mt-4 mb-6;
+    }
+
+    .category-tabs button {
+        @apply px-4 py-2 rounded-lg text-xs font-medium bg-[#F0F2EC] text-[#193B2D] hover:bg-[#E2E6DC] transition cursor-pointer;
+    }
+
+    .category-tabs button.active {
+        @apply bg-[#193B2D] text-white;
+    }
+
+    /* --- GRID MENU --- */
+    .card {
+        @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4;
+    }
+
+    /* Kartu Satuan Menu */
+    .card .menu-item {
+        @apply bg-[#F6F7F3] rounded-xl p-4 border border-transparent hover:border-[#193B2D]/30 transition flex flex-col justify-between;
+    }
+
+    .card .menu-header {
+        @apply flex items-center justify-between mb-1;
+    }
+
+    .card .menu-code {
+        @apply text-[10px] font-semibold tracking-wider text-gray-400 uppercase;
+    }
+
+    .card .menu-header input[type="checkbox"] {
+        @apply w-5 h-5 rounded border-gray-300 text-[#193B2D] focus:ring-[#193B2D] cursor-pointer;
+    }
+
+    .card .menu-item h4 {
+        @apply text-base font-bold text-[#193B2D] m-0;
+    }
+
+    .card .menu-item h6 {
+        @apply text-xs font-normal text-gray-500 mt-0.5 mb-3;
+    }
+
+    .card .menu-item p {
+        @apply text-sm font-bold text-[#193B2D] m-0;
+    }
+
+    /* --- TOMBOL PESAN BAWAH --- */
+    .action-footer {
+        @apply flex justify-end mt-6;
+    }
+
+    .btn-pesan {
+        @apply bg-[#193B2D] hover:bg-[#122B20] text-white text-sm font-medium px-8 py-2.5 rounded-lg shadow transition cursor-pointer;
+    }
+}

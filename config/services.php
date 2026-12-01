@@ -35,4 +35,14 @@ return [
         ],
     ],
 
+    'supplier' => [
+        'url' => env('SUPPLIER_API_URL') ?: (
+            env('LAYANAN_URL')
+                ? rtrim(env('LAYANAN_URL'), '/').'/harga-bahan'
+                : null
+        ),
+
+        'api_key' => env('SUPPLIER_API_KEY') ?: env('LAYANAN_API_KEY'),
+    ],
+
 ];

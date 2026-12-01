@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('stok_masuks', function (Blueprint $table) {
             $table->id('id_stok_masuk');
             $table->foreignId('id_user')
-                ->constrained('user', 'id');
+                ->constrained('users', 'id');
             $table->dateTime('tanggal');
             $table->text('catatan');
 

@@ -14,7 +14,7 @@ return new class extends Migration
         Schema::create('pesanans', function (Blueprint $table) {
             $table->id('id_pesanan');
             $table->foreignId('id_user')
-                    ->constrained('user','id');
+                    ->constrained('users','id');
             $table->integer('nomor_meja');
             $table->enum('metode_bayar',['QRIS','Tunai']);
             $table->enum('status',['baru','diproses','selesai']);

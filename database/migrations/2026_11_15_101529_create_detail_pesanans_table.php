@@ -17,7 +17,7 @@ return new class extends Migration
                     ->constrained('menus','id_menu');
             $table->foreignId('id_pesanan')
                     ->contrained('pesanans','id_pesanan');
-            $table->decimal('jumlah');
+            $table->integer('jumlah');
             $table->decimal('harda_jual');
             $table->decimal('subtotal');
 

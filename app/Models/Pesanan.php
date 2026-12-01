@@ -10,6 +10,7 @@ class Pesanan extends Model
     protected $primaryKey = 'id_pesanan';
 
     protected $fillable = [
+        'nama_pemesan',
         'id_user',
         'nomor_meja',
         'metode_bayar',

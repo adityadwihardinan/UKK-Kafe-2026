@@ -10,6 +10,7 @@ class Resep extends Model
     protected $primaryKey = 'id_resep';
 
     protected $fillable = [
+        'kode_menu',
         'id_menu',
         'id_bahan',
         'takaran',
@@ -24,6 +25,8 @@ class Resep extends Model
         // relasi ke bahan,                      fk          pk
         return $this->belongsTo(Bahan::class, 'id_bahan', 'id_bahan');
     }
+
+
 }
 
 

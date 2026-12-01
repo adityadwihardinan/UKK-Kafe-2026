@@ -10,6 +10,7 @@ class Menu extends Model
     protected $primaryKey = 'id_menu';
 
     protected $fillable = [
+        'kode',
         'nama_menu', 
         'harga_jual',
         'status_menu',
